@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Apex Realty Partners | Premium NYC Real Estate</title>
+    <style>
+        /* RESET & FONTS */
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&family=Playfair+Display:wght@600;700&display=swap');
+        
+        :root {
+            --primary: #0F172A; /* Deep Navy */
+            --accent: #D4AF37; /* Gold */
+            --text: #334155;
+            --bg: #F8FAFC;
+        }
+
+        body {
+            margin: 0;
+            font-family: 'Inter', sans-serif;
+            color: var(--text);
+            background-color: var(--bg);
+        }
+
+        /* HEADER */
+        header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 20px 5%;
+            background: white;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+        }
+
+        .logo {
+            font-family: 'Playfair Display', serif;
+            font-size: 1.5rem;
+            font-weight: 700;
+            color: var(--primary);
+        }
+
+        nav a {
+            text-decoration: none;
+            color: var(--primary);
+            margin-left: 30px;
+            font-weight: 500;
+            transition: color 0.3s;
+        }
+
+        nav a:hover { color: var(--accent); }
+
+        .cta-btn {
+            background: var(--primary);
+            color: white;
+            padding: 12px 25px;
+            border-radius: 4px;
+            text-decoration: none;
+            font-weight: 600;
+            transition: background 0.3s;
+        }
+
+        .cta-btn:hover { background: var(--accent); }
+
+        /* HERO SECTION */
+        .hero {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            height: 85vh;
+            background: linear-gradient(rgba(15, 23, 42, 0.8), rgba(15, 23, 42, 0.7)), url('https://source.unsplash.com/random/1920x1080/?luxury,building');
+            background-size: cover;
+            background-position: center;
+            text-align: center;
+            color: white;
+            padding: 0 20px;
+        }
+
+        .hero-content {
+            max-width: 800px;
+        }
+
+        .hero h1 {
+            font-family: 'Playfair Display', serif;
+            font-size: 3.5rem;
+            margin-bottom: 20px;
+            line-height: 1.2;
+        }
+
+        .hero p {
+            font-size: 1.25rem;
+            margin-bottom: 40px;
+            opacity: 0.9;
+        }
+
+        .hero-cta {
+            background: var(--accent);
+            color: var(--primary);
+            padding: 15px 40px;
+            font-size: 1.1rem;
+            border: none;
+            cursor: pointer;
+            font-weight: 700;
+            transition: transform 0.2s;
+        }
+
+        .hero-cta:hover {
+            transform: translateY(-3px);
+        }
+        
+        /* FEATURES GRID */
+        .features {
+            padding: 80px 5%;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 40px;
+            background: white;
+        }
+
+        .feature-card {
+            padding: 30px;
+            border: 1px solid #eee;
+            border-radius: 8px;
+        }
+
+        .feature-card h3 {
+            color: var(--primary);
+            font-family: 'Playfair Display', serif;
+        }
+
+    </style>
+</head>
+<body>
+
+    <!-- HEADER -->
+    <header>
+        <div class="logo">Apex Realty Partners</div>
+        <nav>
+            <a href="#">Home</a>
+            <a href="#">About</a>
+            <a href="#">Services</a>
+            <a href="#">Testimonials</a>
+        </nav>
+        <a href="#" class="cta-btn">Book Consultation</a>
+    </header>
+
+    <!-- HERO -->
+    <section class="hero">
+        <div class="hero-content">
+            <h1>Exclusive Manhattan Living for the Elite Investor</h1>
+            <p>Access off-market properties and secure your financial future with data-driven real estate strategies.</p>
+            <button class="hero-cta">Get Your Free Property Report</button>
+        </div>
+    </section>
+
+    <!-- SERVICES PREVIEW -->
+    <section class="features">
+        <div class="feature-card">
+            <h3>Luxury Residential</h3>
+            <p>Penthouse and townhome acquisition in NYC's prime locations.</p>
+        </div>
+        <div class="feature-card">
+            <h3>Investment Advisory</h3>
+            <p>Maximize ROI with our exclusive market analysis and portfolio management.</p>
+        </div>
+        <div class="feature-card">
+            <h3>Property Management</h3>
+            <p>Hassle-free maintenance and tenant placement for investors.</p>
+        </div>
+    </section>
+
+</body>
+</html>
